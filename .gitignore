@@ -1,0 +1,39 @@
+```
+# Qt/MOC generated files
+moc_*.cpp
+moc_*.h
+moc_*.o
+ui_*.h
+.qmake.stash
+*.pro.user
+
+# Compiled objects
+*.o
+
+# Executables
+DataViewer
+
+# Build artifacts
+Makefile
+*.pro.user*
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+```
